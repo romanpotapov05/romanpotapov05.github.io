@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roman Potapov — Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="side-nav">
+        <button class="nav-button is-active" data-target="cover">
+            <span class="nav-icon">⌖</span>
+            <span class="nav-label">01 — Cover</span>
+        </button>
+        <button class="nav-button" data-target="introduction">
+            <span class="nav-icon">✳</span>
+            <span class="nav-label">02 — Introduction</span>
+        </button>
+        <button class="nav-button" data-target="projects">
+            <span class="nav-icon">⌘</span>
+            <span class="nav-label">03 — Projects</span>
+        </button>
+        <button class="nav-button" data-target="education">
+            <span class="nav-icon">◈</span>
+            <span class="nav-label">04 — Education</span>
+        </button>
+        <button class="nav-button" data-target="contact">
+            <span class="nav-icon">✉</span>
+            <span class="nav-label">05 — Contact</span>
+        </button>
+    </nav>
+
+    <main class="portfolio">
+        <section class="page cover" id="cover">
+            <div class="cover-grid"></div>
+
+            <div class="page-content cover-content">
+                <p class="eyebrow">PERSONAL ENGINEERING CURRICULUM VITAE · 2026</p>
+                <h1>ROMAN<br>POTAPOV</h1>
+                <p class="cover-subtitle">JUNIOR JAVA BACKEND DEVELOPER</p>
+                <p class="cover-description">
+                    Bachelor of Engineering student · Expected February 2027
+                </p>
+            </div>
+
+            <div class="scroll-hint">SCROLL TO EXPLORE ↓</div>
+        </section>
+
+        <section class="page" id="introduction">
+            <div class="page-content">
+                <span class="section-number">02 / INTRODUCTION</span>
+                <h2>Introduction</h2>
+                <p class="editorial-text">
+                    I focus on backend development with Java, Spring Boot,
+                    and PostgreSQL. I'm currently working on my engineering
+                    thesis, a web application for internal financial audits.
+                </p>
+            </div>
+        </section>
+
+        <section class="page projects" id="projects">
+            <div class="page-content">
+                <span class="section-number">03 / SELECTED WORKS</span>
+                <h2>Selected Projects</h2>
+
+                <article class="project">
+                    <span class="project-label">PROJECT 01 — ENGINEERING THESIS IN PROGRESS</span>
+                    <h3>Financial Audit System</h3>
+                    <p class="project-description">
+                        I'm building a web application to digitize internal financial
+                        audit workflows, control testing, and compliance tracking.
+                    </p>
+                    <div class="project-technologies">
+                        <span>JAVA 21</span>
+                        <span>SPRING BOOT</span>
+                        <span>POSTGRESQL</span>
+                        <span>LIQUIBASE</span>
+                        <span>DOCKER</span>
+                        <span>TESTCONTAINERS</span>
+                    </div>
+                    <a
+                        class="project-link"
+                        href="https://github.com/romanpotapov05/financial-audit-system"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >EXPLORE REPOSITORY ↗</a>
+                </article>
+
+                <div class="project-divider"></div>
+
+                <article class="project">
+                    <span class="project-label">PROJECT 02 — BROWSER EXTENSION</span>
+                    <h3>Gemini Limits</h3>
+                    <p class="project-description">
+                        A lightweight, local-only browser extension that displays Gemini
+                        usage limits directly inside the chat input. Designed with a
+                        privacy-first approach and support for Chrome and Firefox.
+                    </p>
+                    <div class="project-technologies">
+                        <span>TYPESCRIPT</span>
+                        <span>WXT</span>
+                        <span>WEBEXTENSIONS</span>
+                        <span>CHROME</span>
+                        <span>FIREFOX</span>
+                    </div>
+                    <a
+                        class="project-link"
+                        href="https://github.com/romanpotapov05/gemini-limits"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >EXPLORE REPOSITORY ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="page education" id="education">
+            <div class="page-content">
+                <span class="section-number">04 / ACADEMIC BACKGROUND</span>
+                <h2>Education</h2>
+                <p class="editorial-text">
+                    Częstochowa University of Technology<br>
+                    Bachelor of Engineering<br>
+                    Expected February 2027
+                </p>
+                <p class="editorial-text">
+                    <strong>Engineering thesis (in progress)</strong><br>
+                    Design and implementation of an IT system supporting the internal audit
+                    process of financial procedures in an enterprise.
+                </p>
+            </div>
+        </section>
+
+        <section class="page contact" id="contact">
+            <div class="page-content">
+                <span class="section-number">05 / CONNECTIONS</span>
+                <h2>Let's connect.</h2>
+                <p class="editorial-text">Find me online and explore my work.</p>
+
+                <div class="contact-links">
+                    <a href="mailto:mars777work@gmail.com">
+                        <span>Email</span>
+                        <span>mars777work@gmail.com ↗</span>
+                    </a>
+                    <a href="https://github.com/romanpotapov05" target="_blank" rel="noopener noreferrer">
+                        <span>GitHub</span>
+                        <span>Projects &amp; source code ↗</span>
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/roman-potapov-051991391/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <span>LinkedIn</span>
+                        <span>Professional profile ↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
