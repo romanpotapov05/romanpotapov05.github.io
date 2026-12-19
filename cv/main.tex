@@ -1,0 +1,58 @@
+% Compile with pdfLaTeX. All links and contact details are editable below.
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=19mm,top=17mm,bottom=16mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,xcolor}
+\usepackage{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\definecolor{ink}{HTML}{15283C}
+\definecolor{accent}{HTML}{006862}
+\definecolor{muted}{HTML}{40566B}
+\hypersetup{colorlinks=true,urlcolor=accent,pdftitle={Roman Potapov - Java Backend Developer},pdfauthor={Roman Potapov}}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\sectiontitle}[1]{\par\vspace{13pt}{\large\bfseries\color{accent}#1}\par
+\vspace{2pt}{\color{accent}\hrule height .55pt}\vspace{6pt}}
+\newcommand{\project}[3]{\par{\large\bfseries #1}\hfill{\small #2}\par
+{\small\color{muted}#3}\par\vspace{2pt}}
+\newcommand{\point}[1]{\par\addvspace{4pt}\hangindent=1.35em\hangafter=1
+\makebox[1.35em][l]{\color{accent}\textbullet}#1\par}
+\newcommand{\sep}{\enspace{\color{muted}\textbar}\enspace}
+\begin{document}
+\color{ink}\raggedright
+{\fontsize{28}{32}\selectfont\bfseries Roman Potapov}\hfill
+{\large\color{accent}Java Backend Developer}\par
+\vspace{6pt}
+{\small Częstochowa, Poland\sep
+\href{mailto:mars777work@gmail.com}{mars777work@gmail.com}\sep
+\href{https://github.com/romanpotapov05}{GitHub}\sep
+\href{https://www.linkedin.com/in/roman-potapov-051991391/}{LinkedIn}\sep
+\href{https://romanpotapov05.github.io/}{Portfolio}\par}
+\sectiontitle{Education}
+\textbf{Częstochowa University of Technology}\hfill Expected February 2027\par
+Bachelor of Engineering in Informatics\par
+Faculty of Computer Science and Artificial Intelligence\par
+\sectiontitle{Experience}
+\textbf{DSERVE}\quad Student Intern\hfill July 2026\par
+\sectiontitle{Selected projects}
+\project{Financial Audit System}{Engineering thesis, in progress\sep\href{https://github.com/romanpotapov05/financial-audit-system}{Source code}}{Java 21, Spring Boot 4, Spring Security, PostgreSQL, Liquibase, Hibernate Envers}
+\point{Built a REST API to manage internal financial audits from planning to approval and archiving.}
+\point{Enforced segregation of duties by preventing managers from approving audits they led or audits of their own department.}
+\point{Used optimistic locking to reject stale edits. Added an endpoint that lets reviewers trace changes to audit status and assignments.}
+\point{Configured \href{https://github.com/romanpotapov05/financial-audit-system/actions/workflows/backend-ci.yml}{GitHub Actions} to run Maven builds, 60 unit tests and a Spring context test with PostgreSQL via Testcontainers.}
+\vspace{13pt}
+\project{Gemini Limits}{Browser extension\sep\href{https://github.com/romanpotapov05/gemini-limits}{Source code}}{TypeScript, WXT, WebExtensions}
+\point{Built and published a Chrome and Firefox extension that displays remaining Gemini usage limits in the chat input and stores usage data locally.}
+\point{Scheduled background updates and used Gemini's retry interval to handle rate limits.}
+\vspace{10pt}
+\textbf{Additional experience}\quad Contributed to a software development project as part of a team.\par
+\sectiontitle{Technical skills}
+\textbf{Programming}\quad Java, SQL, TypeScript\par
+\textbf{Backend}\quad Spring Boot, Spring Data JPA, Spring Security, REST APIs, JWT\par
+\textbf{Data and testing}\quad PostgreSQL, Liquibase, Hibernate Envers, JUnit, Mockito, Testcontainers\par
+\textbf{Tools}\quad Git, GitHub Actions, Maven, Docker Compose, Linux\par
+\sectiontitle{Languages}
+English (B2, university exam)\sep Polish (B2)\sep Ukrainian (native)
+\end{document}

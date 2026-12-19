@@ -1,0 +1,9 @@
+/.latexdo/
+/.build/
+/main.pdf
+*.aux
+*.out
+*.log
+*.synctex.gz
+*.fls
+*.fdb_latexmk
